@@ -1,0 +1,54 @@
+[
+ {
+  "slug": "cuanto-te-pagan-por-cagar",
+  "url": "cuanto-te-pagan-por-cagar/",
+  "card": "¿Cuánto te pagan por cagar en el trabajo?",
+  "title": "¿Cuánto te pagan por cagar en el trabajo? 1.376 € al año",
+  "desc": "Con el sueldo medio del INE (18,77 €/h), 20 minutos de baño al día son 1.376 € al año y 55.000 € en 40 años. Por comunidades, por sectores y calculadora.",
+  "tema": "trabajo",
+  "tema_l": "Trabajo",
+  "date": "2026-12-09",
+  "stat": "1.376 €",
+  "stat_l": "al año, en el trono",
+  "cover": "media/cagar.jpg"
+ },
+ {
+  "slug": "cuanto-miras-el-movil",
+  "url": "cuanto-miras-el-movil/",
+  "card": "Este año has pasado 63 días enteros en internet",
+  "title": "Cuánto miras el móvil: 63 días al año en internet si tienes 16-24 años",
+  "desc": "Los jóvenes de 16 a 24 años pasan 248,7 minutos al día en internet: 63 días al año. Datos de GfK y AIMC, por edades, por apps y calculadora de tu tiempo de pantalla.",
+  "tema": "jovenes",
+  "tema_l": "Jóvenes",
+  "date": "2026-12-09",
+  "stat": "63 días",
+  "stat_l": "al año en internet (16-24)",
+  "cover": "media/movil.jpg"
+ },
+ {
+  "slug": "barcelona-35-atracos-al-dia",
+  "url": "barcelona-35-atracos-al-dia/",
+  "card": "En Barcelona hay 35 atracos al día",
+  "title": "Barcelona: 35 atracos al día y la tasa de delitos más alta de las grandes ciudades",
+  "desc": "Barcelona registró 12.643 robos con violencia en 2025 (34,6 al día) y 99 delitos por cada 1.000 habitantes, frente a 66 en Madrid. Ranking de 25 ciudades y desglose por delitos.",
+  "tema": "seguridad",
+  "tema_l": "Seguridad",
+  "date": "2026-12-08",
+  "stat": "35",
+  "stat_l": "atracos al día",
+  "cover": "media/barcelona.jpg"
+ },
+ {
+  "slug": "generacion-sin-casa",
+  "url": "generacion-sin-casa/",
+  "card": "Tus padres compraron piso con 3 años de sueldo. Tú necesitas 8",
+  "title": "Generación sin casa: tus padres necesitaban 3 años de sueldo para un piso, tú 8",
+  "desc": "Comprar vivienda en España cuesta 7,98 años de renta del hogar (Banco de España, 4T 2025), frente a 2,96 en 1987. Por provincias, emancipación joven y calculadora.",
+  "tema": "vivienda jovenes",
+  "tema_l": "Vivienda",
+  "date": "2026-12-08",
+  "stat": "7,98",
+  "stat_l": "años de renta para un piso",
+  "cover": "media/generacion.jpg"
+ }
+]

@@ -77,7 +77,7 @@ D.addEventListener('click',function(){$$('.tip.show').forEach(function(t){t.clas
 function drawBars(box,spec,view){
   var w=Math.max(280,box.clientWidth);
   var items=view.items.slice(),longest=Math.max.apply(null,items.map(function(i){return i.l.length})),narrow=w<520||longest*7.4>Math.min(210,w*.34)-12;if(view.sort)items.sort(function(a,b){return b.v-a.v});
-  var rowH=narrow?52:44,top=6,labW=narrow?0:Math.min(210,w*.34),valW=narrow?78:96;
+  var vlen=Math.max.apply(null,items.map(function(i){return fmt(i.v,view).length})),rowH=narrow?52:44,top=6,labW=narrow?0:Math.min(210,w*.34),valW=Math.max(narrow?60:80,vlen*9.2+14);
   var barX=labW,barW=w-labW-valW-6;
   var h=top+items.length*rowH+6;
   var max=view.max||Math.max.apply(null,items.map(function(i){return i.v}));
@@ -193,7 +193,7 @@ function initPiso(){var f=$('#calc-piso');if(!f)return;
   $$('[data-piso]',f).forEach(function(b){b.addEventListener('click',function(){var v=b.dataset.piso.split('|');f.precio.value=v[0];if(v[1])f.sueldo.value=v[1];calc()})});
   function calc(){var p=num(f.precio.value),s=num(f.sueldo.value),a=s>0?p/s:0;
     $('#piso-n').textContent=grp(a,1)+' años';
-    var y=a<=3?'Como tus padres en 1987. Afortunado.':a<=6?'Duro, pero por debajo de la media española.':a<=9.5?'En la zona de la burbuja de 2007.':'Peor que en plena burbuja. Ni con dos vidas.';
+    var y=a<=3.5?'Como tus padres en 1987 (2,96 años). Afortunado.':a<=6?'Duro, pero por debajo de la media española (7,98 años).':a<=9.46?'Entre la media de hoy (7,98) y el máximo de la burbuja (9,46).':'Peor que en el pico de la burbuja de 2007 (9,46 años).';
     $('#piso-t').textContent=y;$('#piso-c').textContent=s>0?'Ahorrando el 30 % de tu sueldo bruto tardarías '+grp(p*.2/(s*.3),1)+' años solo en juntar la entrada (20 %).':'';save()}
   onInput(f,calc)}
 function initPantalla(){var f=$('#calc-pantalla');if(!f)return;
